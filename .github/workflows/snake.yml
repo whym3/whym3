@@ -26,8 +26,8 @@ jobs:
           github_user_name: ${{ github.repository_owner }}
           # Define the output files and their configurations
           outputs: |
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
+            dist/github-snake.svg?color_snake=#3b22d6&color_dots=#e4e7e1,#bdd5f5,#f7bfd0,#ffab7b,#f6d868
+            dist/github-snake-dark.svg?color_snake=#edf0eb&color_dots=#1b2028,#bdd5f5,#f7bfd0,#ffab7b,#f6d868
             dist/ocean.gif?color_snake=orange&color_dots=#bfd6f6,#8dbdff,#64a1f4,#4b91f1,#3c7dd9
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
